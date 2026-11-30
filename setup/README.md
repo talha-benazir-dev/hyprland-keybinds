@@ -37,7 +37,7 @@ first. Every replaced file goes to `~/.config-backup-<timestamp>/`.
 | `hypr/` | `hypr/` | `hyprland.lua` + `config/*.lua` (binds, autostart, inputs, decorations, rules, variables), `scripts/{screenshot,clipboard}.sh`, `xdph.conf` |
 | `waybar/` | `waybar/` | Catppuccin bar: workspaces, window title, clock (12 h, AM/PM), media, CPU/RAM/temp, network, volume, tray, power |
 | `fuzzel/` | `fuzzel/` | Dark Catppuccin launcher |
-| `noctalia-config.toml` | `noctalia/config.toml` | Noctalia with its own bar disabled (Waybar is the bar), polkit agent + panel tweaks |
+| `noctalia-config.toml` | `noctalia/config.toml` | Noctalia with its own bar disabled (Waybar is the bar), polkit agent + panel tweaks; installer also sets its colour scheme to Catppuccin |
 | `kitty/` | `kitty/` | Transparency (0.6), cursor trail, padding, Catppuccin theme |
 | `fish-config.fish` | `fish/config.fish` | Sources the CachyOS fish config and silences the fastfetch greeting |
 | `gtk-3.0/`, `gtk-4.0/` | same | `adw-gtk3-dark`, Yaru-purple icons, Bibata cursor |
@@ -141,6 +141,7 @@ hyprctl reload && hyprctl setcursor Bibata-Modern-Classic 24
 | `xdg-mime query default video/mp4` | `mpv.desktop` |
 | `gsettings get org.gnome.desktop.interface icon-theme` | `'Yaru-purple'` |
 | `noctalia msg wallpaper-get` | `…/purple-mountain-lake.png` |
+| `noctalia msg color-scheme-get` | `builtin Catppuccin` |
 | Open Nautilus | lavender folders, dark header bar |
 | New kitty tab | no fastfetch greeting |
 

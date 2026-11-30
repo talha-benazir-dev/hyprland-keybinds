@@ -167,8 +167,15 @@ if pgrep -x noctalia >/dev/null 2>&1 && command -v noctalia >/dev/null 2>&1; the
     else
         warn "could not set wallpaper; run: noctalia msg wallpaper-set '$WALLPAPER'"
     fi
+    if noctalia msg color-scheme-set builtin Catppuccin >/dev/null 2>&1; then
+        ok "noctalia colour scheme set to Catppuccin"
+    else
+        warn "could not set colour scheme; run: noctalia msg color-scheme-set builtin Catppuccin"
+    fi
 else
-    warn "noctalia not running; after login run: noctalia msg wallpaper-set '$WALLPAPER'"
+    warn "noctalia not running; after login run:"
+    warn "  noctalia msg wallpaper-set '$WALLPAPER'"
+    warn "  noctalia msg color-scheme-set builtin Catppuccin"
 fi
 
 # --- file associations -----------------------------------------------------

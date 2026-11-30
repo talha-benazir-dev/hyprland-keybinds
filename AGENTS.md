@@ -35,6 +35,7 @@ xdg-mime query default x-scheme-handler/https      # helium.desktop
 xdg-mime query default video/mp4                   # mpv.desktop
 gsettings get org.gnome.desktop.interface icon-theme        # 'Yaru-purple'
 noctalia msg wallpaper-get                         # .../purple-mountain-lake.png
+noctalia msg color-scheme-get                      # builtin Catppuccin
 ```
 
 Visual: exactly one bar (Waybar), purple folder icons in Nautilus, dark Bibata
