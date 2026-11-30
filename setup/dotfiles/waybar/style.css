@@ -1,0 +1,152 @@
+/* Waybar — Catppuccin Mocha / noctalia accent */
+
+* {
+  font-family: "JetBrainsMono Nerd Font", "Symbols Nerd Font", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 0;
+}
+
+window#waybar {
+  background: rgba(30, 30, 46, 0.94);
+  color: #cdd6f4;
+  border: 1px solid rgba(203, 166, 247, 0.16);
+  border-radius: 14px;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  padding: 0 8px;
+}
+
+/* launcher */
+#custom-launcher {
+  color: #cba6f7;
+  font-size: 17px;
+  padding: 0 10px 0 2px;
+}
+
+#custom-launcher:hover {
+  color: #f5c2e7;
+}
+
+/* workspaces */
+#workspaces {
+  background: rgba(49, 50, 68, 0.72);
+  border-radius: 9px;
+  padding: 2px 3px;
+  margin: 5px 0;
+}
+
+#workspaces button {
+  color: #7f849c;
+  background: transparent;
+  padding: 0 8px;
+  margin: 0 1px;
+  border-radius: 7px;
+  min-width: 20px;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+#workspaces button:hover {
+  background: #45475a;
+  color: #cdd6f4;
+}
+
+#workspaces button.active {
+  background: #cba6f7;
+  color: #11111b;
+  font-weight: 700;
+}
+
+#workspaces button.urgent {
+  background: #f38ba8;
+  color: #11111b;
+}
+
+/* window title */
+#window {
+  color: #a6adc8;
+  background: rgba(49, 50, 68, 0.55);
+  padding: 0 10px;
+  margin: 5px 0;
+  border-radius: 9px;
+}
+
+window#waybar.empty #window {
+  background: transparent;
+  padding: 0;
+}
+
+/* clock */
+#clock {
+  color: #cba6f7;
+  font-weight: 700;
+  padding: 0 12px;
+}
+
+/* right-hand modules */
+#custom-media,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio {
+  padding: 0 8px;
+}
+
+#custom-media {
+  color: #a6e3a1;
+}
+
+#cpu {
+  color: #89b4fa;
+}
+
+#memory {
+  color: #94e2d5;
+}
+
+#temperature {
+  color: #f9e2af;
+}
+
+#temperature.critical {
+  color: #f38ba8;
+}
+
+#network {
+  color: #89b4fa;
+}
+
+#network.disconnected {
+  color: #f38ba8;
+}
+
+#pulseaudio {
+  color: #f5c2e7;
+}
+
+#pulseaudio.muted {
+  color: #7f849c;
+}
+
+#tray {
+  padding: 0 6px;
+}
+
+#tray > .passive {
+  -gtk-icon-effect: dim;
+}
+
+#custom-power {
+  color: #f38ba8;
+  font-size: 15px;
+  padding: 0 10px 0 6px;
+}
+
+#custom-power:hover {
+  color: #f37799;
+}

@@ -1,0 +1,26 @@
+# Packages used by the Omarchy-style CachyOS setup.
+# Hyprland and uwsm come with CachyOS itself; everything else is installed by
+# setup/install.sh. `helium-browser-bin` lives in the CachyOS repo (AUR on
+# plain Arch); swap it for firefox if unavailable.
+
+kitty
+waybar
+fuzzel
+satty
+cliphist
+wl-clipboard
+grim
+slurp
+playerctl
+nautilus
+mpv
+noctalia
+adw-gtk-theme
+swash
+helium-browser-bin
+fish
+xdg-desktop-portal-hyprland
+
+# Bar / terminal glyphs
+ttf-jetbrains-mono-nerd
+ttf-nerd-fonts-symbols

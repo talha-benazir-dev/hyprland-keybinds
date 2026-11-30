@@ -7,6 +7,28 @@ My Hyprland keybindings and minimal window-manager config, migrated off
 - Target system: CachyOS Hyprland, plain `hyprlang` (`hyprland.conf`)
 - No `omarchy` package, no Quickshell, no web apps, no dock.
 
+> **CachyOS / Hyprland 0.55+ note:** these days CachyOS ships the **Lua**
+> config (`~/.config/hypr/hyprland.lua`). The `.conf` files in this repo are
+> ignored by that setup. Use the native Lua port in
+> [`cachyos-lua/`](cachyos-lua/) instead — it installs into
+> `config/binds.lua` and keeps the rest of the CachyOS config intact.
+
+## Full desktop setup (recommended)
+
+The whole current desktop lives in [`setup/`](setup/): Hyprland Lua config,
+Waybar, fuzzel, kitty, noctalia, GTK/Qt themes, Yaru-purple icons, Bibata
+cursor, Helium/Nautilus/mpv defaults, and the wallpapers.
+
+```bash
+git clone https://github.com/talha-benazir-dev/hyprland-keybinds.git
+cd hyprland-keybinds/setup
+./install.sh
+```
+
+Then log out and back in. Every replaced file is backed up to
+`~/.config-backup-<timestamp>/`. Agents: see [`AGENTS.md`](AGENTS.md) and
+[`setup/README.md`](setup/README.md) for the verification checklist.
+
 ## What's here
 
 | File | Purpose |
